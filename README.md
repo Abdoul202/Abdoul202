@@ -1,4 +1,4 @@
-## Hi there 👋
+
 [![committers.top badge](https://user-badge.committers.top/burkina_faso_private/Abdoul202.svg)](https://user-badge.committers.top/burkina_faso/Abdoul202)
 
 
